@@ -1,6 +1,6 @@
 google.com, pub-1305424236533187, DIRECT, f08c47fec0942fa0
 
-#Updated on 10/22/2026
+#Updated on 12/1/2026
 
 OWNERDOMAIN=shotcut.org
 MANAGERDOMAIN=pubmax.com
@@ -314,6 +314,7 @@ sharethrough.com, 4537, RESELLER, 060d053dcf45cbf3
 dauup.com, 34141, RESELLER
 toponad.com, 16719c20554a4f, RESELLER, 1d49fe424a1a456d
 onetag.com, 8085e58b7e1fb3d, RESELLER
+onetag.com, 8085e58b7e1fb3d-OB, DIRECT
 firstimpression.io, 5091, RESELLER, a960877e77e58dd6
 aps.amazon.com, 4cd01fd0-0780-4b33-a4da-c39467660185, RESELLER, 4582cc3fa09ce42f
 33across.com, 001Pg0000097EabIAE, RESELLER, bbea06d9c4d2853c
@@ -383,3 +384,5 @@ contextweb.com, 563115, RESELLER, 89ff185a4c4e857c
 conversantmedia.com, 100692, RESELLER, 03113cd04947736d
 openx.com, 540031703, RESELLER, 6a698e2ec38604c6
 pubmatic.com, 158100, RESELLER, 5d62403b186f2ace
+triplelift.com, 14925, RESELLER, 6c33edb13117fd86
+triplelift.com, 14925-EB, RESELLER, 6c33edb13117fd86
