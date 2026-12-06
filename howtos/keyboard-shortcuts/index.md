@@ -248,6 +248,8 @@ category: help
 
 ## Subtitles
 
+See the [Subtitles panel guide](https://forum.shotcut.org/pub/subtitles-panel) for help creating, importing, and exporting subtitles.
+
 | Action                       | Windows/Linux                 | macOS
 |------------------------------|-------------------------------|----------------------
 | Create/Edit Subtitle         | Shift+Q                       | shift+Q
